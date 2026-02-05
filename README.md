@@ -1,33 +1,20 @@
-# Principal Component Analysis (PCA) from Scratch
+## Principal Component Analysis (PCA) Starting From Scratch.
 
-This project implements **Principal Component Analysis (PCA)** using only **NumPy**. The goal is to reduce the dimensionality of a dataset while preserving as much variance as possible, transforming correlated features into a set of linearly uncorrelated principal components.
+This project applies Principal Component Analysis (PCA) with the application of NumPy only. The idea is to use non-dimensionality reduction on a set of data, retaining as much variance in the data as possible, converting correlated variables to set of non-correlated principal components that are linearly independent.
 
-##  Project Workflow
+## Project Workflow
 
-The implementation follows these core mathematical steps:
+The steps involved in the implementation are as follows:
 
-1.  **Data Standardization**: Scaled the data to have a mean of 0 and a standard deviation of 1. This ensures that features with larger scales do not dominate the analysis.
-2.  **Covariance Matrix Calculation**: Computed the covariance matrix to understand how the features vary in relation to each other.
-3.  **Eigendecomposition**: Calculated the **eigenvalues** (representing variance magnitude) and **eigenvectors** (representing principal directions) of the covariance matrix.
-4.  **Sorting & Selection**: Sorted the eigenvectors by their corresponding eigenvalues in descending order and selected the top $k$ components.
-5.  **Projection**: Projected the original high-dimensional data onto the new principal component space.
+## Standardization of the Data: Normalized the data to mean 0 and standard deviation of 1. This makes features with large scales not to take emphasis on the analysis.
+## Calculation of Covariance Matrix: Calculated covariance matrix to get an idea of how the features change in respect to one another.
+## Eigendecomposition: Computed covariance eigenvalues (measures of size of variance) and covariance eigenvectors (measures of major directions).
+## Sorting and Selection: The eigenvectors were sorted in descending order (by their corresponding eigenvalues) and the top $k$ components of the eigenvectors were selected.
+## Projection: Projected the original high dimensional data onto the new principal component space.
 
-##  Results
+## Results
 
-The visualization below compares the data before and after the PCA transformation. 
+The following visualization can be compared to the data prior to the transformation of the data (PCA): 
 
-
-
-* **Before PCA**: Data points are plotted in their original feature space where correlations are visible.
-* **After PCA**: Data is rotated and projected onto PC1 and PC2. Notice that **PC1** captures the maximum variance (spread) of the data.
-
-##  Requirements
-
-* Python 3.x
-* NumPy
-* Matplotlib (for visualization)
-
-##  How to Use
-1. Clone the repository.
-2. Ensure your dataset is in a NumPy array format.
-3. Run the notebook/script to see the dimensionality reduction in action.
+ ## Prefiltering PCA: The data points are graphically represented in original feature space where correlation can be observed.
+ ## Following PCA: The data are rotated and projected on PC1 and PC2. Notice that PC1
